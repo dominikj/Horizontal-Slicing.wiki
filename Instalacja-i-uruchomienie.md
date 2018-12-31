@@ -1,5 +1,5 @@
 # Instalacja i uruchomienie managera 
-**System operacyjny:** Zasadniczo managera testowałem na Debianie 9 i Ubuntu 16.04, co do Windows to Docker natywnie działa na Windows dopiero od wersji 10 x64, na wcześniejszych musiał pracować w linuxowej VM. Reszta przedstawionego poradnika dotyczy Debiana/Ubuntu. 
+**System operacyjny:** Zasadniczo managera testowałem na Debianie 9 i Ubuntu 16.04, co do Windows to Docker natywnie działa na tym systemie dopiero od wersji 10 x64, na wcześniejszych musiał pracować w linuxowej VM. Reszta przedstawionego poradnika dotyczy Debiana/Ubuntu. 
 1. Instalacja dockera wg poradnika: https://docs.docker.com/install/linux/docker-ce/ubuntu/
 2. Wykonanie polecenia: ` sudo usermod -aG docker $USER`
 3. Instalacja VirtualBoxa: `sudo apt-get install virtualbox`
