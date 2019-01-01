@@ -68,4 +68,7 @@ Należy tutaj skonfigurować kilka rzeczy:
 * `slice.machine.image.boot2Docker.url` - tutaj jest url do specjalnego zdokeryzowanego obrazu linuxa _Boot2Docker_. Może to być zarówno adres sieciowy jak i na lokalnym dysku. Ja pobrałem na dysk gdyż przy zasobie sieciowym obraz pobierany jest za każdym razem z Internetu przy każdym tworzeniu slice - oszczędza to czas. W moim projekcie wykorzystana została wersja v17.05.0-ce. (https://github.com/boot2docker/boot2docker/releases/download/v17.05.0-ce/boot2docker.iso) 
 * `slice.interface.physical.internet` - interfejs sieciowy fizycznego hosta **do którego to podpięta jest sieć w której będą znajdować się urządzenia podłączające się do slice (np. smartfony)** U mnie np. był to wlan0 bo w domu korzystam z WiFi, a moje testowe urządzenia znajdowały się w tej sieci lokalnej. 
 15. Otworzyć `pass.properties` znajdujący się w tym samym katalogu, uzupełnić wg podanych tam komentarzy.
-16. Wrócić do katalogu `manager`. Uruchomić `mvn spring-boot:run` 
+17. Wrócić do głównego katalogu repo (`Horizontal-Slicing`)
+18. Zbudować aplikację: `mvn clean install`
+19. Przejść do katalogu `manager`. Uruchomić managera `mvn spring-boot:run` 
+20. Aplikacja dostępna jest z poziomu przeglądarki internetowej: `localhost:8080`
